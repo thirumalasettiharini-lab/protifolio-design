@@ -1,0 +1,119 @@
+  
+style>
+{
+margin: 0;
+font-family: Arial, sans-serif; background: #f4f4f4;
+
+}
+
+.container {
+display: flex;
+max-width: 1000px; margin: 20px auto; background: white;
+box-shadow: 0 0 10px rgba(0,0,0,0.2);
+
+}
+
+/* Left Sidebar */
+.sidebar {
+background: #2c3e50; color: white;
+width: 30%;
+padding: 20px;
+text-align: center;
+}
+
+.sidebar img { width: 150px;
+height: 150px;
+border-radius: 50%; object-fit: cover;
+margin-bottom: 15px;
+border: 4px solid white;
+}
+
+.sidebar h2 {
+margin: 10px 0; font-size: 22px;
+}
+
+.sidebar p {
+font-size: 14px;
+margin-bottom: 20px;
+}
+
+.sidebar h3 {
+margin-top: 25px; font-size: 16px;
+border-bottom: 1px solid #ddd; padding-bottom: 5px;
+text-align: left;
+}
+
+.sidebar ul {
+list-style: none; padding: 0;
+text-align: left; margin: 10px 0;
+}
+
+.sidebar ul li {
+font-size: 14px; margin: 5px 0;
+}
+
+/* Main Content */
+.main {
+width: 70%;
+padding: 30px;
+border: 1px solid black;
+
+}
+.main h2 {
+font-size: 20px;
+margin-bottom: 10px; color: #2c3e50;
+}
+
+.main p {
+font-size: 14px; line-height: 1.6;
+background-color: azure;
+box-shadow: 2px 2px 2px gra
+}
+
+.section {
+margin-bottom: 25px;
+
+}
+
+.job {
+margin-bottom: 15px;
+background-color: azure;
+box-shadow: 2px 2px 2px gray;
+}
+
+.job h3 {
+margin: 0;
+font-size: 16px; color: #333;
+}
+
+.job span {
+font-size: 13px; color: gray;
+
+
+}
+.t{
+width: 95%;
+height: 300px;
+border: 1px solid black; margin-top: 10px;
+margin-left: 1%;
+font-size: 20px; padding: 20px;
+box-shadow: 2px 2px 2px 2px grey; border-radius: 10px;
+display: flex;
+align-items: center;
+flex-direction: column;
+
+}
+
+
+
+@media (max-width: 768px) {
+.container {
+flex-direction: column;
+}
+.sidebar, .main { width: 100%;
+}
+}
+
+</head>
+
+</style>
